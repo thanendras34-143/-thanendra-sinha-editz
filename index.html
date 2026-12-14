@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thanendra Editz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader">THANENDRA <span>EDITZ</span></div>
+
+<header>
+    <a class="logo" href="#home">THANENDRA<span>EDITZ.</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#order">Order</a>
+    </nav>
+    <a href="#order" class="nav-btn">Hire Me ↗</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">WELCOME TO MY CREATIVE WORLD</p>
+        <h1>YOUR VIDEO.<br>
+        <span>MY CREATIVITY.</span></h1>
+        <p class="description">
+            I turn your normal videos into amazing cinematic experiences.
+            Professional editing for creators and businesses.
+        </p>
+        <a href="#order" class="main-btn">Order Your Video ↗</a>
+        <a href="#services" class="second-btn">Explore More</a>
+    </div>
+    <div class="circle">
+        <div class="play">▶</div>
+        <h2>VIDEO<br>EDITOR</h2>
+        <p>CREATIVE • MODERN • PROFESSIONAL</p>
+    </div>
+</section>
+
+<section id="services">
+    <p class="tag">WHAT I DO</p>
+    <h2>MY <span>SERVICES</span></h2>
+
+    <div class="grid">
+        <div class="service">
+            <div class="emoji">🎬</div>
+            <h3>Reels Editing</h3>
+            <p>Instagram Reels and YouTube Shorts editing.</p>
+        </div>
+        <div class="service">
+            <div class="emoji">🎮</div>
+            <h3>Gaming Editing</h3>
+            <p>Gaming highlights and montage editing.</p>
+        </div>
+        <div class="service">
+            <div class="emoji">📹</div>
+            <h3>YouTube Editing</h3>
+            <p>Professional YouTube video editing.</p>
+        </div>
+    </div>
+</section>
+
+<section id="pricing">
+    <p class="tag">AFFORDABLE PLANS</p>
+    <h2>MY <span>PRICING</span></h2>
+
+    <div class="grid">
+        <div class="price-card">
+            <h3>Basic</h3>
+            <h1>₹49</h1>
+            <p>Basic video editing</p>
+            <button onclick="selectPlan('Basic - ₹49')">Choose Plan</button>
+        </div>
+        <div class="price-card featured">
+            <div class="ribbon">POPULAR</div>
+            <h3>Standard</h3>
+            <h1>₹99</h1>
+            <p>Effects + Transitions</p>
+            <button onclick="selectPlan('Standard - ₹99')">Choose Plan</button>
+        </div>
+        <div class="price-card">
+            <h3>Premium</h3>
+            <h1>₹199</h1>
+            <p>Advanced editing</p>
+            <button onclick="selectPlan('Premium - ₹199')">Choose Plan</button>
+        </div>
+    </div>
+</section>
+
+<section id="order">
+    <p class="tag">LET'S WORK TOGETHER</p>
+    <h2>PLACE YOUR <span>ORDER</span></h2>
+    <p class="form-info">Fill this form to request your video editing service.</p>
+
+    <form id="orderForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="text" id="youtube" placeholder="YouTube / Instagram ID">
+
+        <input type="tel" id="mobile" placeholder="Your Contact Number" required>
+
+        <select id="service" required>
+            <option value="">Select Editing Service</option>
+            <option>Reels Editing</option>
+            <option>YouTube Editing</option>
+            <option>Gaming Editing</option>
+            <option>Other Editing</option>
+        </select>
+
+        <select id="plan" required>
+            <option value="">Select Your Plan</option>
+            <option>Basic - ₹49</option>
+            <option>Standard - ₹99</option>
+            <option>Premium - ₹199</option>
+            <option>Custom Price</option>
+        </select>
+
+        <textarea id="details" placeholder="Describe your video editing requirements..." required></textarea>
+
+        <button type="submit" class="submit-btn">Submit Order ↗</button>
+    </form>
+</section>
+
+<footer>
+    <h2>THANENDRA <span>EDITZ.</span></h2>
+    <p>Turning Ideas Into Amazing Videos.</p>
+    <p>© 2026 Thanendra Editz</p>
+</footer>
+
+<a class="whatsapp" href="#order">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
